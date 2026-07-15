@@ -40,9 +40,9 @@ Error generating stack: `+e.message+`
 
 /* ---------- HERO ---------- */
 .pg-hero {
-  max-width: 1100px;
+  max-width: 1600px;
   margin: 0 auto;
-  padding: 3.2rem 1.5rem 2rem;
+  padding: 3.2rem clamp(1.5rem, 5vw, 4rem) 2rem;
 }
 .pg-eyebrow {
   font-family: 'IBM Plex Mono', monospace;
@@ -115,9 +115,9 @@ Error generating stack: `+e.message+`
   border-bottom: 1px solid var(--line);
 }
 .pg-trail {
-  max-width: 1100px;
+  max-width: 1600px;
   margin: 0 auto;
-  padding: 0.7rem 1.5rem;
+  padding: 0.7rem clamp(1.5rem, 5vw, 4rem);
   display: flex;
   align-items: center;
   gap: 0.35rem;
@@ -148,9 +148,9 @@ Error generating stack: `+e.message+`
 
 /* ---------- LEGEND ---------- */
 .pg-legend {
-  max-width: 1100px;
+  max-width: 1600px;
   margin: 1.6rem auto 0.4rem;
-  padding: 0 1.5rem;
+  padding: 0 clamp(1.5rem, 5vw, 4rem);
   display: flex;
   flex-wrap: wrap;
   gap: 1.3rem;
@@ -170,9 +170,9 @@ Error generating stack: `+e.message+`
 
 /* ---------- SEMESTER SECTION ---------- */
 .pg-content {
-  max-width: 1100px;
+  max-width: 1600px;
   margin: 0 auto;
-  padding: 0 1.5rem;
+  padding: 0 clamp(1.5rem, 5vw, 4rem);
 }
 .pg-semester {
   padding-top: 2.6rem;
@@ -208,8 +208,8 @@ Error generating stack: `+e.message+`
 
 .pg-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
-  gap: 0.9rem;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.1rem;
   margin-bottom: 0.4rem;
 }
 
@@ -331,9 +331,9 @@ Error generating stack: `+e.message+`
 
 /* ---------- FOOTER ---------- */
 .pg-footer {
-  max-width: 1100px;
+  max-width: 1600px;
   margin: 3.5rem auto 0;
-  padding: 1.6rem 1.5rem 0;
+  padding: 1.6rem clamp(1.5rem, 5vw, 4rem) 0;
   border-top: 1px solid var(--line);
   display: flex;
   flex-wrap: wrap;
